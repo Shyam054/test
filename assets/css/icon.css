@@ -1,0 +1,45 @@
+:root {
+    --icons-size: 1.5rem;
+}
+
+i.icon {
+    display: inline-block;
+    width: var(--icons-size);
+    height: var(--icons-size);
+    background-color: currentColor;
+    -webkit-mask-position: center center;
+    -webkit-mask-repeat: no-repeat;
+    -webkit-mask-size: contain;
+}
+
+.facebook {
+    -webkit-mask-image: url('../icons/facebook.svg');
+}
+
+.instagram-png {
+    -webkit-mask-image: url('../icons/instagram.png');
+}
+
+.instagram2 {
+    -webkit-mask-image: url('../icons/instagram-designs.svg');
+}
+
+.instagram {
+    -webkit-mask-image: url('../icons/instagram.svg');
+}
+
+.x {
+    -webkit-mask-image: url('../icons/x.svg');
+}
+
+.linkedin {
+    -webkit-mask-image: url('../icons/linkedin.svg');
+}
+
+.heart-fill {
+    -webkit-mask-image: url('../icons/heart-fill.svg');
+}
+
+.youtube {
+    -webkit-mask-image: url('../icons/youtube.svg');
+}
